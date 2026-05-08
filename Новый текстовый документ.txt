@@ -1,2 +1,7 @@
 fgtvukrttftvtvgybghjhujgytvvftybg
+<<<<<<< HEAD
 2oigjdfизменение
+=======
+2
+изменение в ветке
+>>>>>>> d8b1044b20d391c42206417666b3fc1b71a275ab
